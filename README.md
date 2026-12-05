@@ -13,7 +13,6 @@
   * <img width="45%" alt="Screenshot YouMeKa (Black)" src="https://github.com/user-attachments/assets/132006c4-ec63-4c03-8592-37a60c274dc0" />
   * <img width="45%" alt="Screenshot YouMeKa" src="https://github.com/user-attachments/assets/1abccc44-431d-4930-8c6f-963ac0f18d05" />
 
-    * <img alt="Bayanihan College" height="14%" src="assets/images/jk/jk-creative.png" width="14%"/>
 * [Bayanihan OpenLibrary](https://mczvc-biomew.github.io/)
   * Bayanihan College
   * Bayanihan Publishing
